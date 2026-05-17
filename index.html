@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kanban Board</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1>Kanban Board</h1>
+
+  <div class="board">
+
+    <div class="column todo"
+         ondragover="allowDrop(event)"
+         ondrop="drop(event,'todo')">
+
+      <h2>To-Do</h2>
+
+      <div class="task-input">
+        <input type="text" id="todo-input" placeholder="Add task">
+        <button onclick="addTask('todo')">Add</button>
+      </div>
+
+      <div id="todo-tasks"></div>
+    </div>
+
+    <div class="column doing"
+         ondragover="allowDrop(event)"
+         ondrop="drop(event,'doing')">
+
+      <h2>Doing</h2>
+
+      <div class="task-input">
+        <input type="text" id="doing-input" placeholder="Add task">
+        <button onclick="addTask('doing')">Add</button>
+      </div>
+
+      <div id="doing-tasks"></div>
+    </div>
+
+    <div class="column done"
+         ondragover="allowDrop(event)"
+         ondrop="drop(event,'done')">
+
+      <h2>Done</h2>
+
+      <div class="task-input">
+        <input type="text" id="done-input" placeholder="Add task">
+        <button onclick="addTask('done')">Add</button>
+      </div>
+
+      <div id="done-tasks"></div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,97 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#f4f4f4;
+  padding:20px;
+}
+
+h1{
+  text-align:center;
+  margin-bottom:25px;
+}
+
+.board{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:20px;
+}
+
+.column{
+  border-radius:12px;
+  padding:15px;
+  min-height:450px;
+}
+
+.todo{
+  background:#ffe5e5;
+}
+
+.doing{
+  background:#fff4cc;
+}
+
+.done{
+  background:#d9ffd9;
+}
+
+.column h2{
+  text-align:center;
+  margin-bottom:15px;
+}
+
+.task-input{
+  display:flex;
+  gap:10px;
+  margin-bottom:15px;
+}
+
+.task-input input{
+  flex:1;
+  padding:10px;
+  border:none;
+  border-radius:8px;
+  outline:none;
+}
+
+.task-input button{
+  padding:10px 14px;
+  border:none;
+  border-radius:8px;
+  background:black;
+  color:white;
+  cursor:pointer;
+}
+
+.task{
+  background:white;
+  padding:12px;
+  border-radius:10px;
+  margin-bottom:12px;
+  cursor:grab;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.delete-btn{
+  background:red;
+  color:white;
+  border:none;
+  padding:5px 8px;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+@media(max-width:768px){
+
+  .board{
+    grid-template-columns:1fr;
+  }
+
+}
